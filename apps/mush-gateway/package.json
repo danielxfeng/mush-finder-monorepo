@@ -20,7 +20,7 @@
     "@types/node": "^24.3.0",
     "@upstash/redis": "^1.35.3",
     "cloudflare": "link:@upstash/redis/cloudflare",
-    "hono": "^4.9.2"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
